@@ -1,0 +1,17 @@
+{
+  "name": "todo-devops-app",
+  "version": "1.0.0",
+  "description": "Todo API with full DevOps pipeline",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --forceExit"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "supertest": "^6.3.0"
+  }
+}
